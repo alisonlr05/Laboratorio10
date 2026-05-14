@@ -1,0 +1,94 @@
+/* ══════════════════════════════════════════════
+   index.css — Estilos globales y theming
+   Las variables CSS se filtran al Shadow DOM,
+   así que aquí es donde personalizás los colores.
+   ══════════════════════════════════════════════ */
+
+/* ── RESET ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── BODY ── */
+body {
+  min-height: 100vh;
+  background: #1a1a2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  padding: 40px 20px;
+}
+
+/* ══════════════════════════════════════════════
+   THEMING — poster-ucr
+   Variables disponibles para personalizar
+   ══════════════════════════════════════════════ */
+poster-ucr {
+  /* Colores principales */
+  --color-primary:      #C8972B;   /* fondo dorado del cartel */
+  --color-accent-1:     #8B3CA7;   /* violeta (badges "La", "Acompaña") */
+  --color-accent-2:     #3EC6E0;   /* celeste (badge "Sede", footer tags) */
+  --color-danger:       #E63946;   /* rojo (badge "Te", exclamación cierre) */
+
+  /* Footer */
+  --color-footer-bg:    #1a1a2e;   /* fondo del footer */
+  --color-footer-text:  #ffffff;   /* texto del footer */
+
+  /* Textos internos */
+  --color-subtitle:     #3d1a5e;   /* texto del subtítulo */
+  --color-stop:         #8B3CA7;   /* color de la frase de impacto */
+  --color-qr-border:    #8B3CA7;   /* borde alrededor del QR */
+
+  /* Dimensiones */
+  --poster-width:       400px;
+  --poster-radius:      16px;
+}
+
+/* ══════════════════════════════════════════════
+   THEMING — sign-ucr
+   ══════════════════════════════════════════════ */
+sign-ucr {
+  /* Poste metálico */
+  --color-pole:         #3a3a3a;
+
+  /* Fondo del cartel */
+  --color-sign-from:    #1a2e6e;   /* color superior del gradiente */
+  --color-sign-to:      #0f1a50;   /* color inferior del gradiente */
+
+  /* Filas */
+  --color-row-text:     #ffffff;
+  --color-row-hover:    rgba(255,255,255,.06);
+  --color-row-border:   rgba(255,255,255,.10);
+
+  /* Flechas */
+  --color-arrow:        #c8d0e8;
+  --color-arrow-hover:  #ffffff;
+
+  /* Footer */
+  --color-footer-bg:    #d0d8e4;
+  --color-footer-text:  #1a2e6e;
+
+  /* Dimensiones */
+  --sign-width:         340px;
+  --sign-radius:        10px;
+}
+
+/* ══════════════════════════════════════════════
+   THEMING — slides-nav
+   ══════════════════════════════════════════════ */
+slides-nav {
+  /* Botón "siguiente" */
+  --color-btn-from:      #8B3CA7;
+  --color-btn-to:        #3EC6E0;
+
+  /* Botón "volver" */
+  --color-btn-back-from: #152368;
+  --color-btn-back-to:   #3EC6E0;
+
+  /* Puntos de navegación */
+  --color-dot-active:    #3EC6E0;
+  --color-dot-inactive:  rgba(255,255,255,0.25);
+}

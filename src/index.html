@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carteles UCR</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Poppins:wght@400;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css"/>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+
+  <!--
+    slides-nav maneja la navegación automáticamente.
+    Cada .slide-item es una "página".
+      data-next → texto del botón para avanzar
+      data-prev → texto del botón para volver
+
+    Para personalizar colores globales usa las CSS vars
+    definidas en index.css sobre el selector correcto.
+  -->
+  <slides-nav>
+
+    <!-- ══════════════════════════════════════════
+         SLIDE 1 — Cartel institucional
+         ══════════════════════════════════════════ -->
+    <div class="slide-item" data-next="Ver cartel de señalización">
+
+      <poster-ucr
+        qr-url="https://ucr.ac.cr"
+        footer-sede="Sede de<br/>Guanacaste"
+      >
+        <!--
+          SLOT "subtitle" → texto principal debajo de los badges
+          Podés poner cualquier HTML aquí
+        -->
+        <span slot="subtitle">El respeto no se negocia</span>
+
+        <!--
+          SLOT "stop" → frase de impacto en morado
+        -->
+        <span slot="stop">¡Pará ya de acosar!</span>
+
+        <!--
+          SLOT "qr-text" → texto encima del QR
+        -->
+        <span slot="qr-text">Si necesitás ayuda, escanea este QR</span>
+
+        <!--
+          SLOT "people-img" → imagen central del cartel
+          Si no se pasa, se usa el atributo people-img (modo legacy)
+        -->
+        <img slot="people-img" src="UCR.jpg" alt="Personas UCR"
+             style="width:65%; display:block; margin:0 auto;
+                    object-fit:cover; object-position:top;"/>
+
+        <!--
+          SLOT "bottom-img" → imagen/logo en la franja inferior dorada
+          Omitir el slot para ocultar esa sección
+        -->
+        <!-- <img slot="bottom-img" src="descarga.png" alt="Logo UCR"/> -->
+
+        <!--
+          SLOT "logo-text" → texto del logo en el footer (default: UCR)
+        -->
+        <!-- <span slot="logo-text">UCR</span> -->
+
+        <!--
+          SLOT "tagline" → líneas de texto del centro del footer
+        -->
+        <!--
+        <span slot="tagline">
+          UCR<br/>Libre de<br/>Acoso Sexual
+        </span>
+        -->
+      </poster-ucr>
+
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         SLIDE 2 — Cartel de señalización
+         ══════════════════════════════════════════ -->
+    <div class="slide-item" data-prev="Volver al cartel anterior">
+
+      <sign-ucr rows='[
+        "Aulas 5, 6, 7",
+        "Apoyo Informático",
+        "Servidores",
+        "Laboratorio 1 y 2",
+        "Coordinación<br>Informática Empresarial"
+      ]'>
+        <!--
+          SLOT "logo" → reemplaza el texto UCR del footer del cartel
+        -->
+        <!-- <img slot="logo" src="logo-ucr.svg" alt="UCR" style="height:28px"/> -->
+      </sign-ucr>
+
+    </div>
+
+  </slides-nav>
+
+</body>
+</html>
